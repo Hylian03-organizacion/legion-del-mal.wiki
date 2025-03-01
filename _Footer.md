@@ -1,1 +1,1 @@
-Esto e sun footer
+Esto es un footer
